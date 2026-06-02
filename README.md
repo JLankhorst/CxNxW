@@ -7,3 +7,5 @@ Full factorial growth room experiment interactively manipulating CO2, nutrients 
 [scripts](scripts/) = contains all scripts for data processing, statistical analyses, and figure production
 
 Please contact Jan Lankhorst (j.a.lankhorst@uu.nl) with any questions regarding use of this data repository.
+
+[![DOI](https://zenodo.org/badge/1253387657.svg)](https://doi.org/10.5281/zenodo.20507509)
